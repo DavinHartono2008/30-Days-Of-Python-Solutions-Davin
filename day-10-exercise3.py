@@ -1,4 +1,3 @@
-"""
 #No1
 file = open("countries.py", "r")
 
@@ -20,7 +19,7 @@ for i in range(0, lengtharray):
     reversefruit.append(fruit[(lengtharray-1)-i])
 
 print(reversefruit)
-"""
+
 
 #No3
 import runpy
