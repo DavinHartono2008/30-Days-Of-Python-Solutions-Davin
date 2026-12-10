@@ -49,15 +49,12 @@ highest_lang_name = ""
 
 for x in range(10):
     highest = 0
-    added = False
     for i in list(language_count):
-        if not added:    
-            if language_count[i] > highest:
-                highest = language_count[i]
-                highest_lang_name = i
-                added = True
-            else:
-                pass 
+        if language_count[i] > highest:
+            highest = language_count[i]
+            highest_lang_name = i
+        else:
+            pass 
     highest_lang.append(highest_lang_name)
     del language_count[highest_lang_name]
 print(language_count)
